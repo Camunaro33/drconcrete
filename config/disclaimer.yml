@@ -1,0 +1,30 @@
+# Text of the start page. Accepted by the project lead for v1.0. Edit it here.
+version: "1.0"
+identity: iM2S, Université Laval
+purpose: For educational and research purposes only
+English:
+  purpose: For educational and research purposes only
+  points:
+    - "**Purpose.** DrConcrete is developed within iM2S at Université Laval for teaching and research. It is not a commercial product or an engineering service."
+    - "**Do not use it for design or safety decisions.** Do not use the data, charts or calculated values to design, approve or build a structure, or to accept a concrete, without laboratory tests and the judgement of a qualified engineer."
+    - "**The data may contain errors.** They come from published datasets and have not been checked one by one against the original papers. Some values are calculated with assumed densities. Always read the original publication."
+    - "**Made with the help of AI.** The software was developed with the assistance of Claude, an AI model by Anthropic. The code and the results may contain mistakes."
+    - "**No warranty and no liability.** DrConcrete is provided as is. To the extent permitted by law, its authors, iM2S, Université Laval, the authors of the datasets and Anthropic accept no liability for its use. You are responsible for how you use the results."
+    - "**Licences.** Cite the original datasets. The Rice dataset (CC BY-NC 4.0) cannot be used commercially."
+  accept: I have read and accept these conditions. I will use DrConcrete for educational or research purposes only.
+  start: Start
+  password: Team password
+  wrong: Wrong password
+Français:
+  purpose: À des fins d'enseignement et de recherche uniquement
+  points:
+    - "**Objectif.** DrConcrete est développé au sein de l'iM2S à l'Université Laval pour l'enseignement et la recherche. Ce n'est ni un produit commercial ni un service d'ingénierie."
+    - "**Ne pas utiliser pour la conception ou la sécurité.** N'utilisez pas les données, les graphiques ou les valeurs calculées pour concevoir, approuver ou construire un ouvrage, ou pour accepter un béton, sans essais en laboratoire et sans le jugement d'une ingénieure ou d'un ingénieur qualifié."
+    - "**Les données peuvent contenir des erreurs.** Elles proviennent de bases de données publiées et n'ont pas été vérifiées une par une dans les articles d'origine. Certaines valeurs sont calculées avec des densités supposées. Consultez toujours la publication d'origine."
+    - "**Réalisé avec l'aide de l'IA.** Le logiciel a été développé avec l'assistance de Claude, un modèle d'IA d'Anthropic. Le code et les résultats peuvent contenir des erreurs."
+    - "**Aucune garantie, aucune responsabilité.** DrConcrete est fourni tel quel. Dans les limites permises par la loi, ses auteurs, l'iM2S, l'Université Laval, les auteurs des bases de données et Anthropic déclinent toute responsabilité quant à son utilisation. Vous êtes responsable de l'usage que vous faites des résultats."
+    - "**Licences.** Citez les bases de données d'origine. La base de Rice (CC BY-NC 4.0) ne peut pas être utilisée à des fins commerciales."
+  accept: J'ai lu et j'accepte ces conditions. J'utiliserai DrConcrete uniquement à des fins d'enseignement ou de recherche.
+  start: Commencer
+  password: Mot de passe de l'équipe
+  wrong: Mot de passe incorrect

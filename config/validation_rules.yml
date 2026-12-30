@@ -1,0 +1,55 @@
+# Automatic checks. They select values to review. They never change or delete a value.
+# "review" limits give Q2 and "serious" limits give Q3. These are working limits chosen for screening, not published criteria.
+measurements:
+  compressive_strength: {review: [1, 250], serious: [0, 400]}
+  flexural_strength: {review: [2, 60], serious: [0, 120]}
+  flexural_lop: {review: [2, 40], serious: [0, 80]}
+  flexural_mor: {review: [2, 60], serious: [0, 120]}
+  tensile_splitting_strength: {review: [1, 40], serious: [0, 60]}
+  tensile_direct_strength: {review: [1, 25], serious: [0, 50]}
+  elastic_modulus: {review: [20, 70], serious: [0, 120]}
+  porosity: {review: [0, 30], serious: [0, 60]}
+  air_content: {review: [0, 12], serious: [0, 30]}
+  slump: {review: [0, 300], serious: [0, 350]}
+  mini_slump_spread: {review: [90, 400], serious: [50, 700]}
+  shrinkage: {review: [0, 2500], serious: [-1000, 10000]}
+  shrinkage_autogenous: {review: [0, 2500], serious: [-1000, 10000]}
+  density: {review: [1800, 4200], serious: [500, 9000]}
+  fiber_elastic_modulus: {review: [1, 260], serious: [0, 1000]}
+mixtures:
+  water_cm: {review: [0.12, 0.80], serious: [0.05, 1.5]}
+  total_mass: {review: [2000, 2700], serious: [1500, 3200]}      # kg per nominal m3
+  absolute_volume: {review: [0.95, 1.05], serious: [0.85, 1.15]} # with the assumed densities
+  sp_percent_cm: {review: [0, 6], serious: [0, 15]}
+  fiber_volume_percent: {review: [0, 6], serious: [0, 12]}
+conditions:
+  curing_temperature: {review: [0, 200], serious: [-20, 300]}
+  relative_humidity: {review: [40, 100], serious: [0, 100]}
+  height_to_width: {review: [0.9, 4.1], serious: [0.05, 20]}
+ages_days: {serious: [0, 36500]}
+strength_drop_with_age: 0.10          # a later strength more than 10% below an earlier one
+same_inputs_different_strength: 0.20  # same mixture, age and conditions, but more than 20% apart
+strength_outlier_mad: 4.0             # distance to the median of concretes with a similar water/cm at 28 days
+strength_outlier_groups: 20
+composition_sum: [90, 105]            # oxides + loss on ignition, %, when at least five oxides are given
+chemistry:                            # reported composition does not fit the reported material
+  - {class: filler.limestone, property: oxide_CaO, max: 57, code: Q3, why: "pure CaCO3 contains 56.0% CaO"}
+  - {class: scm.fly_ash_f, property: oxide_CaO, max: 18, code: Q2, why: "high for a Class F fly ash (ASTM C618 limit since 2019)"}
+  - {class: scm.silica_fume, property: oxide_SiO2, min: 85, code: Q2, why: "below 85% SiO2, usual limit for silica fume"}
+  - {class: filler.quartz, property: oxide_SiO2, min: 90, code: Q2, why: "low for quartz powder"}
+# Titles that announce a prediction model. The data may come from other papers.
+modelling_publications:
+  - 10.3390/ma14174934
+  - 10.1016/j.advengsoft.2009.01.005
+  - 10.1016/j.advengsoft.2008.05.005
+  - 10.1016/j.cscm.2024.e03868
+  - 10.1016/j.conbuildmat.2005.08.009
+  - 10.1016/j.conbuildmat.2010.11.108
+  - 10.1016/j.autcon.2011.11.011
+  - 10.1016/j.measurement.2020.108951
+  - 10.1016/j.conbuildmat.2022.126694
+  - 10.1016/j.istruc.2023.04.009
+  - 10.3390/app9061039
+  - 10.3390/ma15155336
+  - 10.3390/buildings11020044
+  - 10.1016/j.wear.2021.203791

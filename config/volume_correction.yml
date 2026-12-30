@@ -1,0 +1,36 @@
+# Check that the ingredients of each mixture add up to 1 m3, with an optional correction.
+# The correction multiplies every quantity of a mixture by the same factor. Original values are always kept.
+correction:
+  enabled: false                # true or false
+  sources: [DB001, DB002, DB004]   # remove a source to leave it uncorrected
+  apply_to: above_1m3           # above_1m3, or all (also scales up mixtures below 1 m3)
+  tolerance: 0.0                # 0.02 would leave mixtures up to 1.02 m3 unchanged
+
+air_content_percent: 0          # added to the volume of every mixture; none is reported per mixture
+
+# Densities in kg/m3. ASSUMED typical values, not reported by the sources. Please review.
+densities:
+  cement: 3130
+  slag: 2900
+  other_slag: 3300              # copper and steel slags are often heavier
+  fly_ash: 2400
+  silica_fume: 2200
+  calcined_clay: 2550
+  metakaolin: 2550
+  rice_husk_ash: 2150
+  limestone: 2700
+  quartz: 2650
+  glass: 2500
+  nano_caco3: 2700
+  nano_al2o3: 3900
+  nano_tio2: 4000
+  nano_silica: 2200
+  filler: 2650
+  sand: 2650
+  coarse: 2700
+  water: 1000
+  sp: 1070
+  fiber_steel: 7850
+  fiber_pe: 970
+  fiber_pva: 1300
+  fiber_other: 1800

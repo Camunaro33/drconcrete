@@ -1,0 +1,88 @@
+# Material classes. Add a class by adding a line. The original name of each material is always kept.
+binder: {name: Binders}
+cement: {parent: binder, name: Cement (type not stated)}
+cement.portland: {parent: cement, name: Portland cement (type not stated)}
+cement.astm_i: {parent: cement.portland, name: ASTM Type I}
+cement.astm_i_ii: {parent: cement.portland, name: ASTM Type I/II}
+cement.astm_ii: {parent: cement.portland, name: ASTM Type II}
+cement.astm_iii: {parent: cement.portland, name: ASTM Type III}
+cement.astm_v: {parent: cement.portland, name: ASTM Type V}
+cement.type_hs: {parent: cement.portland, name: High sulfate-resistant (Type HS)}
+cement.cem_i: {parent: cement.portland, name: CEM I}
+cement.gb_p_i: {parent: cement.portland, name: "Chinese P·I"}
+cement.gb_p_ii: {parent: cement.portland, name: "Chinese P·II"}
+cement.gb_p_o: {parent: cement, name: "Chinese P·O (may contain additions)"}
+cement.opc_53: {parent: cement.portland, name: Ordinary Portland cement 53 grade}
+cement.white: {parent: cement.portland, name: White cement}
+cement.blended: {parent: cement, name: Blended cement}
+cement.type_il: {parent: cement.blended, name: ASTM Type IL (Portland limestone cement)}
+cement.cem_ii: {parent: cement.blended, name: CEM II}
+cement.cem_iii: {parent: cement.blended, name: CEM III}
+cement.pozzolanic: {parent: cement.blended, name: Portland pozzolan cement}
+cement.slag_blend: {parent: cement.blended, name: Portland cement and GGBFS blend}
+scm: {parent: binder, name: Supplementary cementitious materials}
+scm.slag: {parent: scm, name: Ground granulated blast furnace slag}
+scm.fly_ash: {parent: scm, name: Fly ash (class not stated)}
+scm.fly_ash_f: {parent: scm.fly_ash, name: Fly ash class F}
+scm.fly_ash_c: {parent: scm.fly_ash, name: Fly ash class C}
+scm.silica_fume: {parent: scm, name: Silica fume}
+scm.metakaolin: {parent: scm, name: Metakaolin}
+scm.calcined_clay: {parent: scm, name: Calcined clay}
+scm.rice_husk_ash: {parent: scm, name: Rice husk ash}
+scm.natural_pozzolan: {parent: scm, name: Natural pozzolan}
+scm.nano_silica: {parent: scm, name: Nano-silica}
+filler: {name: Mineral fillers}
+filler.limestone: {parent: filler, name: Limestone powder}
+filler.quartz: {parent: filler, name: Quartz powder}
+filler.silica_flour: {parent: filler, name: Silica flour}
+filler.glass: {parent: filler, name: Glass powder}
+filler.dolomite: {parent: filler, name: Dolomite}
+filler.granite: {parent: filler, name: Granite powder}
+filler.nano_caco3: {parent: filler, name: Nano-CaCO3}
+filler.nano_al2o3: {parent: filler, name: Nano-Al2O3}
+filler.nano_tio2: {parent: filler, name: Nano-TiO2}
+residue: {name: Industrial residues}
+residue.copper_slag: {parent: residue, name: Copper slag}
+residue.steel_slag: {parent: residue, name: Steel slag}
+residue.phosphorous_slag: {parent: residue, name: Phosphorous slag}
+residue.ultrafine_slag: {parent: residue, name: Ultrafine slag powder (type not stated)}
+residue.iron_tailings: {parent: residue, name: Iron tailings}
+residue.gold_tailings: {parent: residue, name: Gold tailings}
+residue.kiln_dust: {parent: residue, name: Cement kiln dust}
+residue.ballast_powder: {parent: residue, name: "Ballast powder (written 'Balast')"}
+residue.reject_fly_ash: {parent: residue, name: Reject fly ash}
+recycled: {name: Recycled materials}
+recycled.brick: {parent: recycled, name: Recycled brick powder}
+recycled.fine_aggregate: {parent: recycled, name: Recycled fine aggregate}
+recycled.fine_powder: {parent: recycled, name: Recycled fine powder}
+recycled.glass: {parent: recycled, name: Glass sand or cullet}
+aggregate: {name: Aggregates}
+aggregate.coarse: {parent: aggregate, name: Coarse aggregate}
+aggregate.fine: {parent: aggregate, name: Fine aggregate (type not stated)}
+aggregate.fine.quartz: {parent: aggregate.fine, name: Quartz or silica sand}
+aggregate.fine.river: {parent: aggregate.fine, name: River sand}
+aggregate.fine.natural: {parent: aggregate.fine, name: Other natural sand}
+aggregate.fine.crushed: {parent: aggregate.fine, name: Crushed or manufactured sand}
+aggregate.fine.bauxite: {parent: aggregate.fine, name: Bauxite}
+aggregate.fine.blend: {parent: aggregate.fine, name: Blend of several sands}
+fiber: {name: Fibers (material not stated)}
+fiber.steel: {parent: fiber, name: Steel fiber (shape not stated)}
+fiber.steel.straight: {parent: fiber.steel, name: Straight steel fiber}
+fiber.steel.hooked: {parent: fiber.steel, name: Hooked-end steel fiber}
+fiber.steel.twisted: {parent: fiber.steel, name: Twisted steel fiber}
+fiber.steel.corrugated: {parent: fiber.steel, name: Corrugated steel fiber}
+fiber.steel.recycled: {parent: fiber.steel, name: Recycled tire steel fiber}
+fiber.pe: {parent: fiber, name: Polyethylene fiber}
+fiber.pva: {parent: fiber, name: PVA fiber}
+fiber.pp: {parent: fiber, name: Polypropylene fiber}
+fiber.carbon: {parent: fiber, name: Carbon fiber}
+fiber.glass: {parent: fiber, name: Glass fiber}
+fiber.cellulose: {parent: fiber, name: Cellulose fiber}
+fiber.wollastonite: {parent: fiber, name: Wollastonite microfiber}
+admixture: {name: Chemical admixtures}
+admixture.sp: {parent: admixture, name: Superplasticizer (chemistry not stated)}
+admixture.sp.pce: {parent: admixture.sp, name: Polycarboxylate superplasticizer}
+admixture.sp.naphthalene: {parent: admixture.sp, name: Naphthalene superplasticizer}
+admixture.sp.acrylic: {parent: admixture.sp, name: Acrylic superplasticizer}
+admixture.vma: {parent: admixture, name: Viscosity-modifying admixture}
+water: {name: Water}

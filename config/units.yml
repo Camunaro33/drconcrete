@@ -1,0 +1,20 @@
+# value in SI-based storage unit = original value * factor + offset
+kg/m3: {dimension: mass per volume, factor: 1, offset: 0}
+kg/kg: {dimension: ratio, factor: 1, offset: 0}
+"%": {dimension: percent, factor: 1, offset: 0}
+MPa: {dimension: stress, factor: 1, offset: 0}
+psi: {dimension: stress, to: MPa, factor: 0.006894757293168, offset: 0}
+GPa: {dimension: modulus, factor: 1, offset: 0}
+mm: {dimension: length, factor: 1, offset: 0}
+in: {dimension: length, to: mm, factor: 25.4, offset: 0}
+um: {dimension: small length, factor: 1, offset: 0}
+mm3: {dimension: volume, factor: 1, offset: 0}
+degC: {dimension: temperature, factor: 1, offset: 0}
+days: {dimension: time, factor: 1, offset: 0}
+um/m: {dimension: strain, factor: 1, offset: 0}
+J: {dimension: energy, factor: 1, offset: 0}
+C: {dimension: electric charge, factor: 1, offset: 0}
+kohm.mm: {dimension: resistivity, factor: 1, offset: 0}
+kgCO2e/m3: {dimension: carbon footprint, factor: 1, offset: 0}
+"1": {dimension: dimensionless, factor: 1, offset: 0}
+specific_gravity: {dimension: mass per volume, to: kg/m3, factor: 1000, offset: 0}

@@ -1,0 +1,21 @@
+# History of versions, newest first. Shown in the application. Add an entry for every new version, also in CHANGELOG.md.
+- version: "1.2"
+  date: 2026-12-30
+  changes:
+    - "Charts: one property against another, for the same mixture."
+    - "Superplasticizer type as a filter, as a chart color and in the table of mixtures."
+    - "Chemical composition of the materials (UNSW) for each mixture, and as a chart variable."
+- version: "1.1"
+  date: 2026-12-30
+  changes:
+    - "Online version for a public repository: the database file is encrypted, and a team password is needed to enter."
+    - "Online version: no exports and no download buttons. The local version keeps them."
+    - "Windows: Start_DrConcrete.bat prepares the environment and opens Spyder, with a DrConcrete icon on the Desktop."
+    - "History of versions shown in the application."
+- version: "1.0"
+  date: 2026-12-30
+  changes:
+    - "First release: Rice, UNSW, Stevens (Mahjoubi & Bao) and Meta BOxCrete in one traceable database."
+    - "Application with overview, sources, mixtures, charts, traceability, quality and export."
+    - "Switch for the 1 m³ correction, SCM in kg/m³ and by type, and Stevens repeats of UNSW hidden."
+    - "Start page with iM2S, Université Laval, educational purpose and conditions of use."

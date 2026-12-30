@@ -1,0 +1,22 @@
+# Criteria used by DrConcrete to label concretes. Labels never come from the name of the source database.
+# A label is "met", "not met" or "undetermined" (information missing). Edit the limits here.
+uhpc_fhwa:
+  description: FHWA definition of UHPC, first two of three conditions
+  source: FHWA-HRT-11-038, https://www.fhwa.dot.gov/publications/research/infrastructure/structures/11038/index.cfm
+  min_strength_mpa: 150      # strictly greater than
+  max_water_cm: 0.25         # strictly less than
+  not_checked: sustained post-cracking tensile strength above 5 MPa
+uhpc_relaxed:
+  description: Working limit of 120 MPa for UHPC candidates
+  source: to be confirmed by the project lead
+  min_strength_mpa: 120
+  max_water_cm: 0.25
+# Labels based on the ingredients. They need no strength.
+fiber_reinforced:
+  description: Reported fiber content above zero
+  source: DrConcrete working rule
+  ingredient: fiber
+no_coarse_aggregate:
+  description: Coarse aggregate reported as zero, so a mortar, a paste or a fine-grained UHPC
+  source: DrConcrete working rule
+  ingredient: coarse

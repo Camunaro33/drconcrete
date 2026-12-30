@@ -1,0 +1,90 @@
+# Property registry. A new property is a new line. "status: reserved" = prepared, no data expected in Phase 1.
+# kind: number, text, series (curve) or file.
+compressive_strength: {family: mechanical, kind: number, unit: MPa}
+flexural_strength: {family: mechanical, kind: number, unit: MPa, note: peak or type not stated}
+flexural_lop: {parent: flexural_strength, family: mechanical, kind: number, unit: MPa, note: limit of proportionality}
+flexural_mor: {parent: flexural_strength, family: mechanical, kind: number, unit: MPa, note: modulus of rupture}
+flexural_residual_l600: {parent: flexural_strength, family: mechanical, kind: number, unit: MPa, note: at a deflection of span/600}
+flexural_residual_l150: {parent: flexural_strength, family: mechanical, kind: number, unit: MPa, note: at a deflection of span/150}
+flexural_toughness: {family: mechanical, kind: number, unit: J}
+elastic_modulus: {family: mechanical, kind: number, unit: GPa}
+tensile_splitting_strength: {family: mechanical, kind: number, unit: MPa}
+tensile_direct_strength: {family: mechanical, kind: number, unit: MPa}
+tensile_first_crack_strength: {family: mechanical, kind: number, unit: MPa}
+tensile_peak_strain: {family: mechanical, kind: number, unit: "%"}
+tensile_strain_capacity: {family: mechanical, kind: number, unit: "%"}
+tensile_modulus: {family: mechanical, kind: number, unit: GPa}
+slump: {family: fresh, kind: number, unit: mm}
+slump_flow: {family: fresh, kind: number, unit: mm, note: Abrams cone}
+mini_slump_spread: {family: fresh, kind: number, unit: mm, note: small cone or flow table. Not comparable with slump_flow}
+flow_unspecified: {family: fresh, kind: number, unit: mm, note: cone not stated}
+air_content: {family: fresh, kind: number, unit: "%"}
+air_void_content: {family: durability, kind: number, unit: "%"}
+porosity: {family: durability, kind: number, unit: "%", needs: method}
+water_absorption: {family: durability, kind: number, unit: "%"}
+freeze_thaw_unresolved: {family: durability, kind: number, unit: "1", note: meaning of the source column unknown}
+chloride_charge_passed: {family: durability, kind: number, unit: C}
+surface_resistivity: {family: durability, kind: number, unit: kohm.mm}
+shrinkage: {family: time_dependent, kind: number, unit: um/m, note: type not stated}
+shrinkage_autogenous: {parent: shrinkage, family: time_dependent, kind: number, unit: um/m}
+shrinkage_drying: {parent: shrinkage, family: time_dependent, kind: number, unit: um/m}
+global_warming_potential: {family: environment, kind: number, unit: kgCO2e/m3}
+# Conditions
+curing_temperature: {family: condition, kind: number, unit: degC}
+relative_humidity: {family: condition, kind: number, unit: "%"}
+curing_pressure: {family: condition, kind: number, unit: MPa}
+curing_method: {family: condition, kind: text}
+# Characteristics of the constituents
+cement_strength_class: {family: material, kind: number, unit: MPa}
+max_particle_size: {family: particle_size, kind: number, unit: mm}
+fiber_length: {family: material, kind: number, unit: mm}
+fiber_diameter: {family: material, kind: number, unit: mm}
+fiber_aspect_ratio: {family: material, kind: number, unit: "1"}
+fiber_tensile_strength: {family: material, kind: number, unit: MPa}
+fiber_elastic_modulus: {family: material, kind: number, unit: GPa}
+density: {family: material, kind: number, unit: kg/m3, note: particle density. Specific gravity x 1000}
+loss_on_ignition: {family: oxide, kind: number, unit: "%"}
+oxide_CaO: {family: oxide, kind: number, unit: "%"}
+oxide_SiO2: {family: oxide, kind: number, unit: "%"}
+oxide_Al2O3: {family: oxide, kind: number, unit: "%"}
+oxide_Fe2O3: {family: oxide, kind: number, unit: "%"}
+oxide_K2O: {family: oxide, kind: number, unit: "%"}
+oxide_Na2O: {family: oxide, kind: number, unit: "%"}
+oxide_SO3: {family: oxide, kind: number, unit: "%"}
+oxide_MgO: {family: oxide, kind: number, unit: "%"}
+oxide_MnO: {family: oxide, kind: number, unit: "%"}
+oxide_Mn3O4: {family: oxide, kind: number, unit: "%"}
+oxide_TiO2: {family: oxide, kind: number, unit: "%"}
+oxide_P2O5: {family: oxide, kind: number, unit: "%"}
+chloride_content: {family: oxide, kind: number, unit: "%"}
+sulfide_content: {family: oxide, kind: number, unit: "%"}
+calcium_carbonate_content: {family: phase, kind: number, unit: "%"}
+# Reserved for future packing models (CPM, CIPM). No data and no model in Phase 1.
+particle_size_distribution: {family: particle_size, kind: series, axes: [particle_diameter, cumulative_passing], status: reserved}
+particle_diameter: {family: particle_size, kind: number, unit: um, status: reserved}
+cumulative_passing: {family: particle_size, kind: number, unit: "%", status: reserved}
+specific_surface_area: {family: material, kind: number, unit: "1", status: reserved, note: unit to define with the method (Blaine or BET)}
+bulk_density: {family: granular, kind: number, unit: kg/m3, status: reserved}
+packing_alpha: {family: granular, kind: number, unit: "1", status: reserved, note: "measured packing density of a material or size class. Test method (wet packing below 150 um, dry packing above), water and admixture dosage stored as conditions"}
+packing_beta: {family: granular, kind: number, unit: "1", status: reserved, note: "virtual packing density calculated from packing_alpha and K. Stored in derived_values, with the model version"}
+compaction_index: {family: granular, kind: number, unit: "1", status: reserved, note: "K of the packing test or of the mixing process. Always linked to a named procedure"}
+aggregate_water_absorption: {family: material, kind: number, unit: "%", status: reserved}
+# Values calculated by DrConcrete. Stored only in derived_values.
+absolute_volume: {family: derived, kind: number, unit: "1", note: "m3 of ingredients per nominal m3, with the densities in volume_correction.yml"}
+quantity_corrected: {family: derived, kind: number, unit: kg/m3, note: "quantity after the optional 1 m3 correction"}
+fiber_volume_percent: {family: derived, kind: number, unit: "%", note: "from kg/m3 and the fiber density"}
+# Mixture descriptors. Formulas are in src/drconcrete/harmonization/descriptors.py and in the transformations table.
+cementitious_content: {family: derived, kind: number, unit: kg/m3}
+aggregate_content: {family: derived, kind: number, unit: kg/m3}
+mixture_density: {family: derived, kind: number, unit: kg/m3, note: "sum of the reported quantities per nominal m3"}
+water_cement_ratio: {family: derived, kind: number, unit: "1"}
+water_cementitious_ratio: {family: derived, kind: number, unit: "1"}
+scm_percent: {family: derived, kind: number, unit: "%"}
+silica_fume_percent: {family: derived, kind: number, unit: "%"}
+superplasticizer_percent: {family: derived, kind: number, unit: "%"}
+sand_aggregate_ratio: {family: derived, kind: number, unit: "1"}
+aggregate_cementitious_ratio: {family: derived, kind: number, unit: "1"}
+aggregate_volume: {family: derived, kind: number, unit: "1", note: "m3 per nominal m3, with assumed densities"}
+paste_volume: {family: derived, kind: number, unit: "1", note: "binder, fillers, water and admixture. m3 per nominal m3, with assumed densities"}
+fiber_volume_total: {family: derived, kind: number, unit: "%"}
+fiber_aspect_ratio_calculated: {family: derived, kind: number, unit: "1"}

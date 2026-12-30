@@ -1,0 +1,129 @@
+metadata_checked: '2026-12-30'
+sources:
+- source_id: DB001
+  folder: DB001_Rice
+  title: Blended Cement Concrete Database
+  authors:
+  - Zhanzhao Li
+  - Kengran Yang
+  - Qiyao He
+  - Kai Gong
+  version: v1
+  published: '2026-08-27'
+  doi: 10.5281/zenodo.18080351
+  concept_doi: 10.5281/zenodo.18080350
+  licence: CC-BY-NC-4.0
+  landing_page: https://zenodo.org/records/18080351
+  associated_publication_doi: 10.1038/s41524-026-02304-6
+  reported_records: 8979
+  files:
+  - filename: blended_cement_concrete_database.csv
+    md5: 62de44f8a0f6612d32bb54a676b41c28
+    url: https://zenodo.org/records/18080351/files/blended_cement_concrete_database.csv?download=1
+  checksum_origin: publisher
+- source_id: DB002
+  folder: DB002_UNSW_UHPC
+  title: Global Dataset of UHPC Mix Designs with Supplementary Cementitious Materials, Nano Additives, and Sustainable Fillers
+  authors:
+  - Umair Jalil Malik
+  - Chi King Lee
+  - Damith Mohotti
+  - Huadong Mo
+  version: '2'
+  published: '2025-09-23'
+  doi: 10.17632/czb7ww5pkz.2
+  concept_doi: 10.17632/czb7ww5pkz
+  licence: CC-BY-4.0
+  landing_page: https://data.mendeley.com/datasets/czb7ww5pkz/2
+  associated_publication_doi: 10.1016/j.dib.2025.112179
+  reported_records: 2188
+  files:
+  - filename: Description (Version-2).docx
+    size_bytes: 16861
+    sha256: 2b55f09d6f9fbcbbece8bb39a90560d6ee041d6053b5889cf60aa005c483bec6
+    url: https://data.mendeley.com/public-files/datasets/czb7ww5pkz/files/dbd95093-5fed-40ad-8031-b05e0de6daf0/file_downloaded
+  - filename: Readme  (Version-2).txt
+    size_bytes: 3045
+    sha256: 2aa178f73e7d087e660c701a7a43a5062c805a54cea24b230f3f2b2e4cfc6b75
+    url: https://data.mendeley.com/public-files/datasets/czb7ww5pkz/files/9d5268b2-c904-4eac-9393-a6bc25645077/file_downloaded
+  - filename: Summary of Dataset (Version-2).xlsx
+    size_bytes: 565816
+    sha256: 4855968da13811c2e667511487437540a3a3c89520ca79d1dc93facca7b7738e
+    url: https://data.mendeley.com/public-files/datasets/czb7ww5pkz/files/bcb88733-bc5e-442c-b6b8-ea5730b393cd/file_downloaded
+  - filename: UHPC Dataset  (Version-2).xlsx
+    size_bytes: 7067833
+    sha256: 4274da215fd1884a8c9be46f1459c2e1dff44b52ad34b9a529fda75a5c077d3a
+    url: https://data.mendeley.com/public-files/datasets/czb7ww5pkz/files/e16412ff-f805-4f67-8be3-dd6920e5362d/file_downloaded
+  checksum_origin: publisher
+  header_rows:
+    UHPC Dataset: 3
+- source_id: DB003
+  folder: DB003_Stevens_UHPC
+  title: The key material properties of ultra-high-performance concrete (UHPC)
+  authors:
+  - Soroush Mahjoubi
+  - Yi Bao
+  version: '3'
+  published: '2022-11-02'
+  doi: 10.17632/dd62d5hyzr.3
+  concept_doi: 10.17632/dd62d5hyzr
+  licence: CC-BY-4.0
+  landing_page: https://data.mendeley.com/datasets/dd62d5hyzr/3
+  associated_publication_doi: 10.1016/j.resconrec.2022.106741
+  reported_records: 1228
+  files:
+  - filename: Compressive strength.xlsx
+    size_bytes: 46657
+    sha256: 14f8b4dfc3611fb80f8a22a8e6257efada2fb356b68afe9fd38999533da377c3
+    url: https://data.mendeley.com/public-files/datasets/dd62d5hyzr/files/8acb9ddb-56a2-45a2-8403-74a035116b5c/file_downloaded
+  - filename: Flexural strength.xlsx
+    size_bytes: 23194
+    sha256: a9a6446492fdd763185c201d83fd960f20a0e85ad3cf3b45530a9ac390fb0bea
+    url: https://data.mendeley.com/public-files/datasets/dd62d5hyzr/files/d58aac57-83f5-4ef9-acaf-fe3cf1eddf4d/file_downloaded
+  - filename: Mini-slump spread.xlsx
+    size_bytes: 21599
+    sha256: 5daacc6e9dbd3798efc50d43904630bd6dbcc57f5c9fac23070159a0debb5f64
+    url: https://data.mendeley.com/public-files/datasets/dd62d5hyzr/files/2cdc7ae2-5680-4e00-bdd7-77fdac261712/file_downloaded
+  - filename: Porosity.xlsx
+    size_bytes: 19873
+    sha256: f97d864f2e85a8475e8462e386736cca99be4833cafef93f2fdb79c023d49152
+    url: https://data.mendeley.com/public-files/datasets/dd62d5hyzr/files/a6ae4a92-91ba-42be-a0c3-ad19119f9629/file_downloaded
+  checksum_origin: publisher
+  header_rows: 2
+- source_id: DB004
+  folder: DB004_Meta_BOxCrete
+  title: BOxCrete data (SustainableConcrete repository)
+  authors:
+  - Bayezid Baten
+  - M. Ayyan Iqbal
+  - Sebastian Ament
+  - Julius Kusuma
+  - Nishant Garg
+  version: commit 3f5a455
+  commit: 3f5a4559c7596912f83cd849f76b8a6353badd6d
+  published: '2026-12-11'
+  doi: null
+  concept_doi: null
+  licence: MIT
+  landing_page: https://github.com/facebookresearch/SustainableConcrete
+  associated_publication_doi: null
+  associated_publication: arXiv:2603.21525
+  reported_records: null
+  checksum_origin: recorded from the archive supplied on 2026-12-30
+  files:
+  - filename: boxcrete_data.csv
+    size_bytes: 61491
+    sha256: 8cf705f4558b941e049b997ff97122c06d4d4420f972f9ba2aec49ca09649402
+    url: https://github.com/facebookresearch/SustainableConcrete/blob/3f5a4559c7596912f83cd849f76b8a6353badd6d/data/boxcrete_data.csv
+  - filename: LICENSE
+    size_bytes: 1088
+    sha256: da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93
+    url: https://github.com/facebookresearch/SustainableConcrete/blob/3f5a4559c7596912f83cd849f76b8a6353badd6d/LICENSE
+  - filename: CITATION
+    size_bytes: 731
+    sha256: 4ab6e32ffc6c0ed8817fc31387819b449fbd1499485739c5ee38cc89da8d1f52
+    url: https://github.com/facebookresearch/SustainableConcrete/blob/3f5a4559c7596912f83cd849f76b8a6353badd6d/CITATION
+  - filename: materials_background.md
+    size_bytes: 5714
+    sha256: e1bbc1206a97bf6882c80729e51adf6aa6ec028ea34f263baca86cbd8da0ec18
+    url: https://github.com/facebookresearch/SustainableConcrete/blob/3f5a4559c7596912f83cd849f76b8a6353badd6d/docs/materials_background.md
